@@ -15,43 +15,37 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Data Analyst Intern</h4>
+                <h5>Overload Ware Labs Ai</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>Feb 2026</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Completed a remote internship as a Data Analyst Intern, applying data analysis techniques such as data cleaning, EDA, and reporting to real-world datasets and business problems. Demonstrated professionalism, dedication, and strong proficiency in analytical workflows, contributing valuable insights to ongoing projects.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>B.Tech CSE Undergraduate</h4>
+                <h5>Assam University, Silchar</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2022 - 2026</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Pursuing computer science, engineering, and data systems. Maintained a CGPA of 7.0 (Till 7th sem) and developed hands-on programming, analytical thinking, data structures, database management, and collaborative problem-solving skills.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Data Science Certifications</h4>
+                <h5>Oracle & IBM</h5>
               </div>
-              <h3>NOW</h3>
+              <h3>2025 - 2026</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Oracle Cloud Infrastructure (OCI) 2025 Certified Data Science Professional and IBM Data Science Certified. Trained in cloud machine learning pipelines, exploratory data analysis, data preparation, modeling, evaluation, and generative AI workflows.
             </p>
           </div>
         </div>
